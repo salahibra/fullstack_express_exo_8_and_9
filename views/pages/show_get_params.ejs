@@ -1,0 +1,8 @@
+
+<% query = typeof query !== 'undefiened'? query: "None" %>
+<p>Liste des Données GET reçues:</p>
+<ul>
+    <% for(let key in query) { %>
+        <li><strong><%= key %>:</strong> <%= query[key] %></li>
+    <% } %>
+</ul>
